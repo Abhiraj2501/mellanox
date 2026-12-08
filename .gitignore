@@ -1,0 +1,13 @@
+.venv/
+Data/images/
+artifacts/
+__pycache__/
+.DS_Store
+
+Data/
+.vscode/
+
+Data/
+.vscode/
+
+BIG_FOLDER/
